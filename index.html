@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SciSim - Interactive Science & Math Lab</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div id="app">
+        <nav id="main-nav">
+            <div class="logo">SciSim</div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active" data-route="home">Home</a>
+                <a href="#chemistry" class="nav-link" data-route="chemistry">Chemistry</a>
+                <a href="#physics" class="nav-link" data-route="physics">Physics</a>
+                <a href="#math" class="nav-link" data-route="math">Math</a>
+            </div>
+        </nav>
+        
+        <main id="content">
+            <!-- Dynamic Content Loaded Here -->
+        </main>
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>
